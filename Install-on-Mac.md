@@ -4,7 +4,7 @@ See [https://www.videolan.org/vlc/download-macosx.ja.html](https://www.videolan.
 
 Move VLC.app to folder **/Applications/**
 
-### set ENV
+## ENV
 
 ```
 export CGO_LDFLAGS="-L/Applications/VLC.app/Contents/MacOS/lib -Wl,-rpath,/Applications/VLC.app/Contents/MacOS/lib"
