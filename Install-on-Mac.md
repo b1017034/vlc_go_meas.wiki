@@ -11,3 +11,9 @@ export CGO_LDFLAGS="-L/Applications/VLC.app/Contents/MacOS/lib -Wl,-rpath,/Appli
 export CGO_CFLAGS="-I/Applications/VLC.app/Contents/MacOS/include -O0 -g -Wall"
 export VLC_PLUGIN_PATH="/Applications/VLC.app/Contents/MacOS/plugins"
 ```
+
+## Versions
+
+* Go lang: 1.14
+* VLC: 3.0.6
+* libvlc-go: v3.0.6 
